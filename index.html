@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Anniversary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="music/your-eyes.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Opening -->
+<div id="opening" class="center">
+  <div id="opening-letter">L</div>
+
+  <div id="opening-message">
+    Love is the quiet way my heart leans toward you without asking permission.
+    It’s the warmth that settles in my chest when I think of your smile, the calm
+    that follows your voice like a promise I didn’t know I was waiting for.
+    <br><br>
+    Loving you feels like gravity. Unavoidable. Gentle but absolute.
+    <br><br>
+    And if love had a heartbeat, my dearest, it would sound like yours…
+  </div>
+</div>
+
+<!-- Main Sections -->
+<div id="sections" class="hidden">
+  <div class="section" onclick="openSection(1)">
+    <img src="images/section1.png">
+    <p>Section One</p>
+  </div>
+  <div class="section" onclick="openSection(2)">
+    <img src="images/section2.png">
+    <p>Section Two</p>
+  </div>
+  <div class="section" onclick="openSection(3)">
+    <img src="images/section3.png">
+    <p>Section Three</p>
+  </div>
+</div>
+
+<!-- Hidden Messages -->
+<div id="hidden-container" class="hidden">
+  <img id="hidden-image">
+  <p id="hidden-text">Hidden message will go here</p>
+</div>
+
+<!-- Restart -->
+<button id="restart">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>

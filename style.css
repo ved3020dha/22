@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+
+body {
+  background: linear-gradient(180deg, #fff6f8, #fdecef);
+  height: 100vh;
+  overflow: hidden;
+  color: #3a3a3a;
+}
+
+.center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#opening-letter {
+  font-size: 120px;
+  color: #d96c7b;
+  cursor: pointer;
+  animation: pop 2s ease forwards;
+}
+
+#opening-message {
+  margin-top: 30px;
+  max-width: 700px;
+  opacity: 0;
+  line-height: 1.8;
+  transition: opacity 3s ease;
+}
+
+.show {
+  opacity: 1;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  60% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+/* Hearts */
+.heart {
+  position: absolute;
+  color: #f08ca1;
+  animation: fall 6s linear infinite;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10px); opacity: 0; }
+  to { transform: translateY(110vh); opacity: 1; }
+}
+
+/* Sections */
+#sections {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.section {
+  text-align: center;
+  cursor: pointer;
+}
+
+.section img {
+  width: 200px;
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+.section img:hover {
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Hidden message */
+#hidden-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#hidden-image {
+  width: 300px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+/* Restart */
+#restart {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #d96c7b;
+  color: white;
+  cursor: pointer;
+}
